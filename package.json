@@ -1,0 +1,16 @@
+{
+  "name": "invata-backend",
+  "version": "1.0.0",
+  "description": "WebSocket backend for Collab Board",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
